@@ -1,6 +1,12 @@
 This option finds a minimum cost set of links that connect all the nodes together
 
-#Input
+# Input
+
+## format
+
+The first line specifies the calculation required.  It must contain
+
+`format spans`
 
 ## Links
 | Column | Description |
@@ -14,6 +20,7 @@ This option finds a minimum cost set of links that connect all the nodes togethe
 
 <pre>
 input
+format spans
 l 1 2 1
 l 2 3 1
 l 2 4 10
