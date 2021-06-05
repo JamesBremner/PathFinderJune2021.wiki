@@ -36,6 +36,7 @@ Links will be added between nodes where missing with cost set to a large number.
 
 # Example
 
+<pre>
 c 1 5 a
 c 3 7 b
 c 5 5 c
@@ -44,3 +45,4 @@ c 2 1 e
 c 3 3 f
 
 route b -> a -> e -> f -> c -> d ->
+</pre>
