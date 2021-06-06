@@ -31,5 +31,5 @@ l 3 4
 l 3 5
 ```
 
-![](https://github.com/JamesBremner/PathFinder2/raw/master/doc/cams.png)
+![cams](https://user-images.githubusercontent.com/2046227/120936885-4fdc3800-c6d8-11eb-966a-577e1c81b1dd.png)
 
