@@ -31,4 +31,4 @@ l 3 4
 l 3 5
 ```
 
-<img src="https://github.com/JamesBremner/PathFinder2/blob/master/doc/cams.png"></a>
+<img src="https://github.com/JamesBremner/PathFinder2/raw/master/doc/cams.png"></a>
