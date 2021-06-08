@@ -10,7 +10,7 @@ Input is accepted in two formats of space delimited text files
 
 The first line specifies the calculation required. It must contain
 
-`format costs`
+`format sales`
 
 ## Cities
 
@@ -37,6 +37,7 @@ Links will be added between nodes where missing with cost set to a large number.
 # Example
 
 <pre>
+format sales
 c 1 5 a
 c 3 7 b
 c 5 5 c
