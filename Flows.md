@@ -8,6 +8,13 @@ The first line specifies the calculation required.  It must contain
 
 `format flows`
 
+## graph mode
+
+| Column | Description |
+|---|---|
+1 | g for graph
+
+If present, this must be the second line.  It specifies that the links are directed.  If absent the links are undirected.
 
 ## Links
 | Column | Description |
