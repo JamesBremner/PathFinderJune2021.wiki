@@ -4,9 +4,12 @@ This option finds maximum flow through graph of links with specified maximum cap
 
 ## format
 
-The first line specifies the calculation required.  It must contain
+The first line specifies the calculation required. 
 
-`format flows`
+| Column | Description |
+|---|---|
+1 | 'format'
+2 | 'flows' or 'multiflows'
 
 ## graph mode
 
@@ -24,12 +27,13 @@ If present, this must be the second line.  It specifies that the links are direc
 3 | dst node name
 4 | maximum capacity
 
-## start
+## source
 | Column | Description |
 |---|---|
 1 | s
-2 | starting node name
+2 | source node name
 
+For flows calculation, only the last source node will be used.  mutiflows will add together flows from all sources specified.
 
 ## end
 | Column | Description |
