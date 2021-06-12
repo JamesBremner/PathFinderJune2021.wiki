@@ -41,19 +41,47 @@ For flows calculation, only the last source node will be used.  mutiflows will a
 1 | e
 2 | node name
 
-## Example
+## Example 1
 
 ```
 format flows
-l a b 300
+g
+l src a 210
+l a b 200
 l a c 200
 l b d 500
 l c d 500
-s a
+s src
 e d
 
 
 total flow 500
 ```
+
+## Example 2
+
+```
+format multiflows
+g
+l src a 210
+l src2 b 50
+l a b 200
+l a c 200
+l b d 500
+l c d 500
+s src
+s src2
+e d
+
+a -- b capacity 200 used 10
+a -- c capacity 200 used 200
+src -- a capacity 210 used 210
+b -- d capacity 500 used 60
+src2 -- b capacity 50 used 50
+c -- d capacity 500 used 200
+total flow 260.000000
+
+```
+
 
 
