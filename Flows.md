@@ -9,7 +9,13 @@ The first line specifies the calculation required.
 | Column | Description |
 |---|---|
 1 | 'format'
-2 | 'flows' or 'multiflows'
+2 | calculation name
+
+Available calculations
+
+- 'flows' maximum flow from one source
+- 'multiflows' maximum flow from several sources
+- 'equiflows' maximum flow from one source with equal flows on every outlink in a node
 
 ## graph mode
 
@@ -83,5 +89,24 @@ total flow 260.000000
 
 ```
 
+## Example 3
+```
+format equiflows
+g
+g
+l 1 2 4
+l 1 3 5
+l 2 3 2
+l 2 4 3
+l 3 4 6
+s 1
+e 4
 
+total flow 8.000000
+2 -> 3 capacity 2 used 2
+2 -> 4 capacity 3 used 2
+1 -> 2 capacity 4 used 4
+1 -> 3 capacity 5 used 4
+3 -> 4 capacity 6 used 6
+```
 
