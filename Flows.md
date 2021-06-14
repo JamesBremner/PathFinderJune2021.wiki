@@ -15,7 +15,7 @@ Available calculations
 
 - 'flows' maximum flow from one source
 - 'multiflows' maximum flow from several sources
-- 'equiflows' maximum flow from one source with equal flows on every outlink in a node
+- 'equiflows' maximum flow from one source with equal flows on every outlink in a node   https://stackoverflow.com/questions/67908818
 
 ## graph mode
 
