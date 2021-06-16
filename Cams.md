@@ -31,5 +31,5 @@ l 3 4
 l 3 5
 ```
 
-![cams](https://user-images.githubusercontent.com/2046227/120936885-4fdc3800-c6d8-11eb-966a-577e1c81b1dd.png)
+![image](https://user-images.githubusercontent.com/2046227/122287129-9abb3400-cebe-11eb-9095-530755d9447d.png)
 
