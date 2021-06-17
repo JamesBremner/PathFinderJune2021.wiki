@@ -32,3 +32,5 @@ graph links
 span links
 (2,1,1) (2,3,1) (3,4,1)
 </pre>
+
+![image](https://user-images.githubusercontent.com/2046227/120936975-d6911500-c6d8-11eb-9bc2-c67df948fbde.png)
