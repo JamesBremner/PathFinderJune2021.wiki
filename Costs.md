@@ -46,8 +46,7 @@ e 4
 1 -> 2 -> 3 -> 4 ->  Cost is 6
 ```
 
+![image](https://user-images.githubusercontent.com/2046227/120937017-05a78680-c6d9-11eb-9571-57d70303c1c1.png)
 
 
-<img src="https://github.com/JamesBremner/PathFinder/blob/main/doc/costs.png" alt="demo"></a>
-<img src="https://github.com/JamesBremner/PathFinder/blob/main/doc/costs2.png" alt="demo"></a>
 
