@@ -47,3 +47,5 @@ c 3 3 f
 
 route b -> a -> e -> f -> c -> d ->
 </pre>
+
+ ![image](https://user-images.githubusercontent.com/2046227/120936942-a77aa380-c6d8-11eb-9f4d-6b2c59e4edc3.png)
