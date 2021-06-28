@@ -60,7 +60,32 @@ This has a snag - it can create two nodes with the same name.  We need to be abl
 
 This is inefficient.  However, it only needs to be done once when the node is added.  Then the algorithms that search through the graph can use fast lookup of nodes by index number.
 
-Now we can prevent two nodes being created with the same name
+The inefficiency becomes a real problem if the graph has thousands of nodes.  At the expense of consuming more memory, the construction of large graphs can be greatly speeded up by maintaining a map of node indices, keyed by node name
+
+        std::map<std::string, int > myMapNameToIndex;
+
+When a new node is constructed, both the maps must be updated
+
+                // node does not exist, create a new one
+                // with a new index and add it to the graph
+                n = myG.size();
+                myG.insert(std::make_pair(n, cNode(name)));
+                myMapNameToIndex[name] = n;
+
+Now we can use the new map to optimise find( const std::string &name)
+
+      int find(const std::string &name)
+        {
+            try {
+                return myMapNameToIndex.at( name );
+            }
+            catch(...)
+            {  
+            }
+            return -1;
+        }
+
+At last we can efficiently prevent two nodes being created with the same name
 
         int cGraph::findoradd(const std::string &name)
         {
