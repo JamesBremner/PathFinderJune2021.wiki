@@ -101,6 +101,8 @@ At last we can efficiently prevent two nodes being created with the same name
             return n;
         }
 
+PathFinder can construct a graph with 403,394 nodes and 3,387,388 links by reading a text representation in 2.5 seconds https://github.com/JamesBremner/PathFinder2/wiki/Performance
+
 Humans, in addition to being terrible counters, are also over confident in their counting prowess.  When they specify a graph like this
 
 `1 -> 2`
