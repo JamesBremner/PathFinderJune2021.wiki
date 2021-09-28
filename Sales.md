@@ -4,9 +4,9 @@ The order of visiting nodes will be displayed, with a graphical representation.
 
 # Input
 
-Input is accepted in two formats of space delimited text files
+Input is accepted in two formats, cities or links, of space delimited text files
 
-###format
+### Format
 
 The first line specifies the calculation required. It must contain
 
