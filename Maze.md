@@ -36,4 +36,22 @@ Here is the graphviz representation of the maze graph
 
 ![image](https://user-images.githubusercontent.com/2046227/146076993-247ce286-94b3-4997-be0e-fc43020a778b.png)
 
-To generate solvable mazes, use https://github.com/JamesBremner/maze
+To generate solvable mazes, use an input file like this
+
+```
+format maze
+gen -rows 5 -cols 5 binary -file mazgen.txt
+```
+
+The second line specifies the maze to generate
+
+gen -rows "number of rows" -cols "number of columns" "algorithm" -file "output file"
+
+The algorithm can be "binary" or "recursive"
+
+ binary tree algorithm
+        https://en.wikipedia.org/wiki/Maze_generation_algorithm#Simple_algorithms
+
+ recursive division algorithm
+        https://en.wikipedia.org/wiki/Maze_generation_algorithm#Recursive_division_method
+
