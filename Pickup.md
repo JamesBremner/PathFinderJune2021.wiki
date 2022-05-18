@@ -10,7 +10,7 @@ The first line specifies the calculation required. It must contain
 
 `format pickup`
 
-## Locations
+### Locations
 
 Each line thereafter specifies the name and type occupying a location
 
