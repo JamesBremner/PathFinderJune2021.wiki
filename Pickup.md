@@ -10,30 +10,16 @@ The first line specifies the calculation required. It must contain
 
 `format pickup`
 
-## Drivers
+## Locations
+
+Each line thereafter specifies the name and type occupying a location
 
 | Column | Description |
 |---|---|
-1 | 'd' for driver
+1 | 'd' for driver<br>'c' for cargo<br>'e' for end( destination )
 2 | x location of start point
 3 | y location of start point
 4 | name
 
-## Cargoes
 
-| Column | Description |
-|---|---|
-1 | 'c' for cargo
-2 | x location
-3 | y location
-4 | name
-
-## Destinations
-
-| Column | Description |
-|---|---|
-1 | 'e' for end location
-2 | x location 
-3 | y location
-4 | name
 
