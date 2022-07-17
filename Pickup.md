@@ -36,4 +36,4 @@ c 2 2 c5
 c 6 6 c6
 ```
 
-![](![image](https://user-images.githubusercontent.com/2046227/179424324-96b184d6-985a-4fec-ade9-bf32bd992fe7.png))
+![image](https://user-images.githubusercontent.com/2046227/179424324-96b184d6-985a-4fec-ade9-bf32bd992fe7.png)
