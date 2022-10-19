@@ -1,4 +1,4 @@
-The option allocates agents to tasks
+The option allocates agents to tasks, optimizing the number of tasks that receive agents.
 
 # Input
 
